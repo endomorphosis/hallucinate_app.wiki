@@ -7,7 +7,7 @@ The goal of this is an edge focused MLOPS framework, that uses libp2p and IPFS (
 Peers can join multiple pubsub (publish/subscribe) queues, and when a request is made from a member of its peer group, batched inference can be used to keep the queue low, and meanwhile optimizing the compute efficiency of edge compute nodes, by both reducing the amount of network traffic needed to download models multiple times, but also by using the hardware resources more efficiently, and being able to share results from peer to peer reduces the network load in a “hub and spoke” network topology, when the peers are  topologically closer neighbors than the data center. 
 Company’s Competitive Edge. We believe by pushing as much of the compute to the edge, we can achieve overall lower latency times compared to datacenter compute, if there are sufficient compute nodes running at the edge, which can be made more easily amenable once the webNN (web neural network) standards are approved. This will allow the browser itself to request machine learning compute from the operating system, and from inside of a web browser or electron app. To perform inference, a IPFS content id (CID) points to code and data that can be retrieved via IPFS, and then packaged into a wasm (web assembly) container, to then be executed either at the edge or by another trusted peer, we also have a three.js animated avatar that can provide an interface between the user and the language modeling tasks.
 
-**Alignment
+**Alignment**
 
 ***
 
@@ -32,18 +32,13 @@ The advantage of Interplanetary linked Data, is that it will allow you to link y
 
 The these ML ops architecture choices lead to a natural paradigm where you can more easily work on a “dataflow programming” paradigm, which means that we create little “data ponds” and we setup pipelines from one to the other, and each pipeline is supposed to filter or augment the input data and fill up another pond with data, so for example filtering out medical data of an entire health system, to find specific cures for specific diseases, with a series of analysis pipelines. You might have seen with something like Apache Kafka and Spark, but instead using web neural networks, ipfs and libp2p as the compute / data storage layer, with the advantage being that everything runs in javascript and can either be ran in a server environment or in a client browser or electron app environment, and on any hardware device. 
 
-
-****Solution’s Advantages
-
-***
-
+**Solution’s Advantages**
 
 This solution’s advantage to some other products in the space, is that I’m keeping the parts of the code modularization, and mostly as extensions around the already existing Huggingface API, so that there will be minimal changes needed to a python stack, while preparing for WebNN to be released from draft stage by the w3 consortium, which will allow the Huggingface Transformers.js library to be implemented in traditional web development frameworks and the inference to be ran on the clients device rather than expecting the client to manage code dependencies and technical debt to even deliver the compute environment, because it runs entirely in the browser.
 
 Moreover because its “local first”, once you download all the model weights and datasets you need for your work, you can completely take the device offline, completely encrypt the disk and pull own the networking card, it should still be able to perform inference and switch between the models it needs to use as “tools”, even without needing to send a single API request to another computer.
 
-**Solution’s Disadvantages
-
+**Solution’s Disadvantages**
 
 ***
 
