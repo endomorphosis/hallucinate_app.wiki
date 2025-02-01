@@ -1,4 +1,4 @@
-**###Solution Introduction**
+###Solution Introduction
 
 The goal of this is an edge focused MLOPS framework, that uses libp2p and IPFS (Interplanetary file system) for networking and networked file system, and allows peers in the network to share with each other what file hashes they have in their repository, what AI models they provides inference for, and what model and data metadata it has received from others. Files added to the IPFS daemon “bucket” are indexed with an embedding model, and a knowledge graph is generated about the data, which then can be queried by the language model.
 
@@ -29,13 +29,13 @@ The advantage of Interplanetary linked Data, is that it will allow you to link y
 The these ML ops architecture choices lead to a natural paradigm where you can more easily work on a “dataflow programming” paradigm, which means that we create little “data ponds” and we setup pipelines from one to the other, and each pipeline is supposed to filter or augment the input data and fill up another pond with data, so for example filtering out medical data of an entire health system, to find specific cures for specific diseases, with a series of analysis pipelines. You might have seen with something like Apache Kafka and Spark, but instead using web neural networks, ipfs and libp2p as the compute / data storage layer, with the advantage being that everything runs in javascript and can either be ran in a server environment or in a client browser or electron app environment, and on any hardware device. 
 
 
-**###Solution’s Advantages**
+###Solution’s Advantages
 
 This solution’s advantage to some other products in the space, is that I’m keeping the parts of the code modularization, and mostly as extensions around the already existing Huggingface API, so that there will be minimal changes needed to a python stack, while preparing for WebNN to be released from draft stage by the w3 consortium, which will allow the Huggingface Transformers.js library to be implemented in traditional web development frameworks and the inference to be ran on the clients device rather than expecting the client to manage code dependencies and technical debt to even deliver the compute environment, because it runs entirely in the browser.
 
 Moreover because its “local first”, once you download all the model weights and datasets you need for your work, you can completely take the device offline, completely encrypt the disk and pull own the networking card, it should still be able to perform inference and switch between the models it needs to use as “tools”, even without needing to send a single API request to another computer.
 
-###**Solution’s Disadvantages**
+###Solution’s Disadvantages
 
 This is a greenfield project, i.e. work that nobody else is doing, so a lot of the work is essentially custom one off work, and it relies on dependencies for technology that is relatively new, and while IPFS has been out for 10 years, that is nothing compared to mature file systems like ZFS, NTFS, EXT4, etc, and even some newer technologies have been rolled into the specification as it has matured, and perhaps may still mature yet further and perhaps with breaking changes, but most likely backwards compatible changes. 
 
