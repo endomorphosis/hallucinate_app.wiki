@@ -65,10 +65,14 @@ I am using this architecture to generate structured data about the legal corpus,
 This architecture is currently being developed as an educational aide, in collaboration with Intel Corporation and LAION (Large Artificial Intelligence Open Network), as the means to construct a graph rag pipeline and 3d avatar to educate students around the world, and as a low risk demonstration of the use of the technology to retrieve facts and synthesize disparate sources of information using GraphRag (Graph Retrieval Augmented Generation)
 
 https://www.intel.com/content/www/us/en/developer/articles/technical/bud-e-ai-assisted-education-for-all.html
+https://huggingface.co/datasets/laion/LAION-Audio-300M
+https://huggingface.co/datasets/laion/English-ConcatX-Abstract
+https://huggingface.co/datasets/laion/German-ConcatX-Abstract
 
 The other use of the technology is being developed as a paralegal, given that the state of Oregon has an acute attorney shortage, but because of the risk in generating incorrect answers, the for this purpose is delayed until such a time as we can secure insurance from the Oregon State Bar for its use as a paralegal assistant.
 
 https://docs.google.com/presentation/d/1_PejXm_nDP_b_Vig_WcnUh4WkFsSy2U0-ERQP2SD6-4/edit?usp=sharing
+https://huggingface.co/datasets/laion/Caselaw_Access_Project_embeddings
 
 **UML Diagrams**
 
