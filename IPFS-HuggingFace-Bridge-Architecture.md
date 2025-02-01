@@ -34,6 +34,8 @@ The these ML ops architecture choices lead to a natural paradigm where you can m
 
 **Solution’s Advantages**
 
+***
+
 This solution’s advantage to some other products in the space, is that I’m keeping the parts of the code modularization, and mostly as extensions around the already existing Huggingface API, so that there will be minimal changes needed to a python stack, while preparing for WebNN to be released from draft stage by the w3 consortium, which will allow the Huggingface Transformers.js library to be implemented in traditional web development frameworks and the inference to be ran on the clients device rather than expecting the client to manage code dependencies and technical debt to even deliver the compute environment, because it runs entirely in the browser.
 
 Moreover because its “local first”, once you download all the model weights and datasets you need for your work, you can completely take the device offline, completely encrypt the disk and pull own the networking card, it should still be able to perform inference and switch between the models it needs to use as “tools”, even without needing to send a single API request to another computer.
