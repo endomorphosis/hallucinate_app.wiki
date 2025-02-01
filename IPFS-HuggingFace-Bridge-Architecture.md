@@ -50,7 +50,15 @@ An example of that is that the protocol labs people created a “proof of storag
 
 It is likely that this protocol or one like it will be eventually adopted as a standard, because there is a need for something like this to exist, but I cannot guarantee that the standard that I am creating is going to be the standard in the future, given that there are tech companies with bigger pockets and more influence than me, but that I will have to adapt this work to the standards as they evolve over time.
 
-Degree of Innovation. This micro service architecture is completely different than what most people are running, which typically has some docker containers from github repositories that are glued together with kubernetes, in that both it does not have the bloat that running the containers involves, but also that its supposed to be a tightly coupled set of tools, that abstract away the data structures and model inference code into plug and play components that can be imported by reference by the content id hash of the resource, as long as the datatype e.g. “pdf, xls, png”, matches the datatype that the models support, and then these two can be combined to construct a knowledge graph out of those two things,  and this knowledge graph acts as a bridge between the symbolic representations and the neural networks, so that humans and neural networks can come to a common representation about what the data actually means.
+**Degree of Innovation**
+
+***
+
+This micro service architecture is completely different than what most people are running, which typically has some docker containers from github repositories that are glued together with kubernetes, in that both it does not have the bloat that running the containers involves, but also that its supposed to be a tightly coupled set of tools, that abstract away the data structures and model inference code into plug and play components that can be imported by reference by the content id hash of the resource, as long as the datatype e.g. “pdf, xls, png”, matches the datatype that the models support, and then these two can be combined to construct a knowledge graph out of those two things,  and this knowledge graph acts as a bridge between the symbolic representations and the neural networks, so that humans and neural networks can come to a common representation about what the data actually means.
+
+**In Deployment**
+
+***
 
 I am using this architecture to generate structured data about the legal corpus, because our system of laws are not based on “next token prediction”, e.g. the frequency of when two words appear together, instead of the words is a part of a structured “legal system”, which has evolved and changed over time. Therefore to construct a “formal system” of laws, the texts that make up the laws, constitution, and case law, must be synthesized into a sort of knowledge graph. From that knowledge graph a sort of “first order logic” can be derived, which can be used as a reinforcement learning model to provide a “reward” and “loss” to adjust the language model outputs when it “hallucinates” 
 
@@ -62,5 +70,15 @@ The other use of the technology is being developed as a paralegal, given that th
 
 https://docs.google.com/presentation/d/1_PejXm_nDP_b_Vig_WcnUh4WkFsSy2U0-ERQP2SD6-4/edit?usp=sharing
 
+**UML Diagrams**
+
+***
+
 ![357736268-9b1695ee-a3d0-41bf-a010-8757d6138ca1](https://github.com/user-attachments/assets/f848cf44-e3f6-4856-8028-ac043638e1aa)
 ![357108775-19cd87d5-d049-467c-a5ea-b53a636b6422](https://github.com/user-attachments/assets/0ba5c0e6-336e-4115-8851-c9e8e7623140)
+
+**Project Tracking**
+
+***
+
+https://github.com/users/endomorphosis/projects/1/views/9
